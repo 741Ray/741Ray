@@ -19,7 +19,7 @@
 
 | 成果 | 说明 | 链接 |
 |---|---|---|
-| GitHub 学习笔记 | 理解 Geek 精神、GitHub/Fork/PR 机制、DNS 与网络排查 | [查看](https://github.com/741Ray/Tasks/blob/main/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0.md) |
+| GitHub 学习笔记 | 理解 Geek 精神、GitHub/Fork/PR 机制 | [查看](https://github.com/741Ray/Tasks/blob/main/%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0.md) |
 | Markdown 练习 | 用分级标题、列表、引用块组织一份整洁文档 | [查看](https://github.com/741Ray/Tasks/blob/main/markdown%E7%BB%83%E4%B9%A0.md) |
 | Profile README 主页 | 建成本仓库，美化个人主页 | [就是这里](https://github.com/741Ray/741Ray) |
 
@@ -33,7 +33,7 @@
 | Tasks 仓库索引 | 用 README 建立各阶段文档的跳转入口 | [查看](https://github.com/741Ray/Tasks) |
 
 ### 阶段三 · Web 基础与 GitHub Pages
-> 第一次把 HTML / CSS / JS 串起来，做出能点、能看的网页
+> 从零基础开始，把HTML、CSS和Javascript一点点串起来
 
 | 成果 | 说明 | 链接 |
 |---|---|---|
@@ -57,9 +57,8 @@
 - **技能**：`clone → add → commit → push` 提交流程；提 PR 协作；HTML 搭骨架、CSS 做样式、JS 加交互（DOM、事件、`@keyframes` 动画）
 - **新的理解**：
   - **Geek 精神**是"好奇之心，改变之力"。一届届学长学姐把学习经过写成任务书，像和前辈隔空对话——这种传承本身就让人兴奋。
-  - **开源协作的意义**其核心机制是 Fork + PR：我改好了，请原作者拉取合并。
-  - **Markdown 的哲学**：它只能告诉你"是什么"（标题、列表），不能告诉你"长什么样"（颜色、字体、居中）。"没有完美的技术，只有合适的场景。"
-
+  - **Markdown 使用**：它只能告诉你"是什么"（标题、列表），不能告诉你"长什么样"（颜色、字体、居中）。"没有完美的技术，只有合适的场景。"
+  - **开源协作** 通过提pr,我理解了开源协作的意义，也更加能体会思维碰撞的价值
 ---
 
 ## 🤔 问题与思考
