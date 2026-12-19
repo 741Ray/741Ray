@@ -46,7 +46,7 @@
 
 | 成果 | 说明 | 链接 |
 |---|---|---|
-| 🎮 Geek 招新网站复刻 | 固定导航、页内跳转、卡片布局、问答交互 | [查看](https://741Ray.github.io/Tasks/recruit/) |
+| 🎮 Geek 招新网站复刻 | 固定导航、页内跳转、卡片布局、问答交互 | [点开看看](https://741Ray.github.io/Tasks/recruit/) |
 | 复刻编后感 | 分清"我掌握的"和"AI 写的" | [查看](https://github.com/741Ray/Tasks/blob/main/%E7%BD%91%E9%A1%B5%E5%A4%8D%E5%88%BB%E7%BC%96%E5%90%8E%E6%84%9F.md) |
 
 ---
