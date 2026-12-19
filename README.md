@@ -1,10 +1,10 @@
 <div align="center">
 
-# 👋 Hi, I'm 付家瑞 (741Ray)
+# 🍀 Fu Jiarui
 
-**中南民族大学 计算机科学与技术专业 · ntgeek-team 2026 秋季 Geek 组考核成员**
+**计科2026级 · 2026 秋季 Geek 组考核成员**
 
-> 好奇之心，改变之力 —— 从第一行 Markdown 到第一个上线的网页
+> 好奇之心，改变之力 —— 从第一行 Markdown 到第一个网页
 
 [![GitHub](https://img.shields.io/badge/GitHub-741Ray-black?logo=github)](https://github.com/741Ray)
 
@@ -15,7 +15,7 @@
 ## 🎯 阶段成果
 
 ### 阶段一 · GitHub 入门与 Markdown
-> Geek 的出厂设置：认识 GitHub，学会用 Markdown 写文档
+> 初次接触GitHub，学会用 Markdown 写文档
 
 | 成果 | 说明 | 链接 |
 |---|---|---|
@@ -29,7 +29,7 @@
 | 成果 | 说明 | 链接 |
 |---|---|---|
 | Git 学习笔记 | clone / add / commit / push 完整流程 | [查看](https://github.com/741Ray/Tasks/blob/main/Git%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0.md) |
-| Git 学习感想 | 向组织仓库提交 PR，已合并入 main | [查看文件](https://github.com/ntgeek-team/2026-Geek-Autumn/blob/main/tech-assessment/stage1/git-idea/git-by%20%E4%BB%98%E5%AE%B6%E7%91%9E.md) |
+| Git 学习感想 | 向组织仓库提交 PR，已合并入 main | [查看](https://github.com/ntgeek-team/2026-Geek-Autumn/blob/main/tech-assessment/stage1/git-idea/git-by%20%E4%BB%98%E5%AE%B6%E7%91%9E.md) |
 | Tasks 仓库索引 | 用 README 建立各阶段文档的跳转入口 | [查看](https://github.com/741Ray/Tasks) |
 
 ### 阶段三 · Web 基础与 GitHub Pages
@@ -37,16 +37,16 @@
 
 | 成果 | 说明 | 链接 |
 |---|---|---|
-| 🍂 校园秋景展示 | 六张秋景图 + 点击显示地点的交互，已部署 | [在线预览](https://741Ray.github.io/Tasks/) |
-| 编后感 | 记录从构想到实现的完整过程 | [查看](https://github.com/741Ray/Tasks/blob/main/%E7%BD%91%E9%A1%B5%E5%88%B6%E4%BD%9C%E7%BC%96%E5%90%8E%E6%84%9F.md) |
+| 🍂 校园秋景展示 | 六张秋景图 + 点击显示地点的交互 | [点开看看](https://741Ray.github.io/Tasks/) |
 | 三份学习笔记 | HTML / CSS / JavaScript 基础整理 | [HTML](https://github.com/741Ray/Tasks/blob/main/HTML%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0.md) · [CSS](https://github.com/741Ray/Tasks/blob/main/CSS%20%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0.md) · [JS](https://github.com/741Ray/Tasks/blob/main/JavaScript%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0.md) |
+| 编后感 | 记录从构想到实现的完整过程 | [查看]
 
 ### 阶段四 · 复刻招新网站
-> 照着需求点还原一个真实页面，也是我对"自己到底会什么"的一次盘点
+> 照着需求点逐个还原，也是复盘自己真正掌握了多少
 
 | 成果 | 说明 | 链接 |
 |---|---|---|
-| 🎮 Geek 招新网站复刻 | 固定导航、页内跳转、卡片布局、问答交互，已部署 | [在线预览](https://741Ray.github.io/Tasks/recruit/) |
+| 🎮 Geek 招新网站复刻 | 固定导航、页内跳转、卡片布局、问答交互 | [查看](https://741Ray.github.io/Tasks/recruit/) |
 | 复刻编后感 | 分清"我掌握的"和"AI 写的" | [查看](https://github.com/741Ray/Tasks/blob/main/%E7%BD%91%E9%A1%B5%E5%A4%8D%E5%88%BB%E7%BC%96%E5%90%8E%E6%84%9F.md) |
 
 ---
@@ -56,8 +56,8 @@
 - **工具**：GitHub、Git Bash、Markdown、VS Code、GitHub Pages、Watt Toolkit
 - **技能**：`clone → add → commit → push` 提交流程；提 PR 协作；HTML 搭骨架、CSS 做样式、JS 加交互（DOM、事件、`@keyframes` 动画）
 - **新的理解**：
-  - **Geek 精神**是"好奇之心，改变之力"。一届届学长学姐把踩过的坑写成任务书，像和前辈隔空对话——这种传承本身就让人兴奋。
-  - **开源协作**的核心机制是 Fork + PR：我改好了，请原作者拉取合并。
+  - **Geek 精神**是"好奇之心，改变之力"。一届届学长学姐把学习经过写成任务书，像和前辈隔空对话——这种传承本身就让人兴奋。
+  - **开源协作的意义**其核心机制是 Fork + PR：我改好了，请原作者拉取合并。
   - **Markdown 的哲学**：它只能告诉你"是什么"（标题、列表），不能告诉你"长什么样"（颜色、字体、居中）。"没有完美的技术，只有合适的场景。"
 
 ---
@@ -102,7 +102,7 @@
 
 - [📼 全部学习记录 · Tasks 仓库](https://github.com/741Ray/Tasks)
 - [🍂 校园秋景网页](https://741Ray.github.io/Tasks/) · [🎮 招新网站复刻](https://741Ray.github.io/Tasks/recruit/)
-- [📖 考核任务书](https://github.com/ntgeek-team/2026-Geek-Autumn/blob/main/tech-assessment/stage1/README.md)
+- [📖 Geek考核任务书](https://github.com/ntgeek-team/2026-Geek-Autumn/blob/main/tech-assessment/stage1/README.md)
 
 ---
 
