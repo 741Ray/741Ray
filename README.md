@@ -54,7 +54,7 @@
 ## 📚 学习收获
 
 - **工具**：GitHub、Git Bash、Markdown、VS Code、GitHub Pages、Watt Toolkit
-- **技能**：`clone → add → commit → push` 提交流程；提 PR 协作；HTML 搭骨架、CSS 做样式、JS 加交互（DOM、事件、`@keyframes` 动画）
+- **技能**：`clone → add → commit → push` 提交流程；提 PR 协作；HTML 搭骨架、CSS 做样式、JS 加交互
 - **新的理解**：
   - **Geek 精神**是"好奇之心，改变之力"。一届届学长学姐把学习经过写成任务书，像和前辈隔空对话——这种传承本身就让人兴奋。
   - **Markdown 使用**：它只能告诉你"是什么"（标题、列表），不能告诉你"长什么样"（颜色、字体、居中）。"没有完美的技术，只有合适的场景。"
